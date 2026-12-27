@@ -28,14 +28,14 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --bg: #f5f5f7;
+    --bg: #f4f5f9;
     --surface: #ffffff;
     --text: #1d1d1f;
     --muted: #424245;
     --subtle: #86868b;
     --border: rgba(0, 0, 0, 0.09);
-    --accent: #0071e3;
-    --tag-bg: #e8e8ed;
+    --accent: #315cfa;
+    --tag-bg: #eaecf2;
     --tag-text: #424245;
     --serif: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
     --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
@@ -50,8 +50,8 @@
     --muted: #c7c7cc;
     --subtle: #98989f;
     --border: rgba(255, 255, 255, 0.11);
-    --accent: #2997ff;
-    --tag-bg: #2c2c2e;
+    --accent: #7593ff;
+    --tag-bg: #282a32;
     --tag-text: #c7c7cc;
   }
 
@@ -60,12 +60,12 @@
   }
 
   html.dark .btn-primary {
-    background: #2997ff;
+    background: var(--accent);
     color: #ffffff;
   }
 
   html.dark .btn-primary:hover {
-    background: #147bd1;
+    background: #5d7ef0;
   }
 
   html.dark .work-card:hover {
@@ -114,7 +114,7 @@
     justify-content: space-between;
     min-height: 64px;
     padding: 0.5rem 3rem;
-    background: rgba(245,245,247,0.78);
+    background: rgba(244,245,249,0.82);
     backdrop-filter: saturate(180%) blur(20px);
     -webkit-backdrop-filter: saturate(180%) blur(20px);
     border-bottom: 1px solid var(--border);
@@ -178,7 +178,7 @@
     width: 320px;
     height: 320px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(81,113,195,0.08) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(49,92,250,0.12) 0%, transparent 70%);
     pointer-events: none;
     transform: translate(-50%, -50%);
     transition: left 0.15s ease, top 0.15s ease;
@@ -263,12 +263,12 @@
   }
 
   .btn-primary {
-    background: var(--text);
-    color: var(--bg);
+    background: var(--accent);
+    color: #ffffff;
   }
 
   .btn-primary:hover {
-    background: #147bd1;
+    background: #2448d8;
     transform: translateY(-1px);
     box-shadow: 0 8px 20px rgba(0,113,227,0.18);
   }
@@ -461,10 +461,19 @@
     justify-content: center;
     font-family: var(--serif);
     font-size: 3rem;
-    color: var(--border);
+    color: #ffffff;
+    font-weight: 700;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.18);
     letter-spacing: -0.02em;
     user-select: none;
   }
+
+  .cover-faveway { background: linear-gradient(135deg, #c2410c, #7f1d1d); }
+  .cover-series { background: linear-gradient(135deg, #1d4ed8, #172554); }
+  .cover-voila { background: linear-gradient(135deg, #0f766e, #064e3b); }
+  .cover-ielts { background: linear-gradient(135deg, #b45309, #78350f); }
+  .cover-bsa1 { background: linear-gradient(135deg, #1d4ed8, #1e3a8a); }
+  .cover-ecommerce { background: linear-gradient(135deg, #047857, #064e3b); }
 
   .work-info {
     padding: 1.25rem 1.5rem;
@@ -746,7 +755,7 @@
 </head>
 <body>
 <!-- SCROLL PROGRESS BAR -->
-<div id="scroll-progress" style="position:fixed;top:0;left:0;height:2.5px;background:var(--accent, #5171c3);width:0%;z-index:1000;transition:width 0.1s linear;"></div>
+<div id="scroll-progress" style="position:fixed;top:0;left:0;height:2.5px;background:var(--accent, #315cfa);width:0%;z-index:1000;transition:width 0.1s linear;"></div>
 <!-- CURSOR GLOW -->
 <div class="cursor-glow" id="cursor-glow"></div>
 
@@ -801,7 +810,7 @@
     <a href="faveway.html" class="work-card featured fade-up">
       <div class="work-img">
         <div class="work-img-inner">
-          <div class="work-placeholder" style="background: #f0efe9; width:100%; height:100%; font-size:1rem; color:#b5b4af; display:flex; align-items:center; justify-content:center; font-family:var(--sans); letter-spacing:0.04em; text-transform:uppercase;">Faveway — Case study cover</div>
+          <div class="work-placeholder cover-faveway" style="font-size:1rem; font-family:var(--sans); letter-spacing:0.08em; text-transform:uppercase;">Faveway</div>
         </div>
       </div>
       <div class="work-info">
@@ -822,7 +831,7 @@
     <a href="series.html" class="work-card fade-up">
       <div class="work-img">
         <div class="work-img-inner">
-          <div class="work-placeholder" style="background: #ede9f0; width:100%; height:100%; font-size:0.875rem; color:#c0b8cc; display:flex; align-items:center; justify-content:center; font-family:var(--sans); letter-spacing:0.04em; text-transform:uppercase;">SeriesV2</div>
+          <div class="work-placeholder cover-series" style="font-size:0.875rem; font-family:var(--sans); letter-spacing:0.08em; text-transform:uppercase;">Series</div>
         </div>
       </div>
       <div class="work-info">
@@ -843,7 +852,7 @@
     <a href="bsa.html" class="work-card fade-up">
       <div class="work-img">
         <div class="work-img-inner">
-          <div class="work-placeholder" style="background: #e9f0ec; width:100%; height:100%; font-size:0.875rem; color:#b8ccbe; display:flex; align-items:center; justify-content:center; font-family:var(--sans); letter-spacing:0.04em; text-transform:uppercase;">BSA</div>
+          <div class="work-placeholder cover-voila" style="font-size:0.875rem; font-family:var(--sans); letter-spacing:0.08em; text-transform:uppercase;">Voila</div>
         </div>
       </div>
       <div class="work-info">
@@ -864,7 +873,7 @@
     <a href="weloveieltsmaterialcard.html" class="work-card fade-up">
       <div class="work-img">
         <div class="work-img-inner">
-          <div class="work-placeholder" style="background: #f0ebe9; width:100%; height:100%; font-size:0.875rem; color:#ccb8b5; display:flex; align-items:center; justify-content:center; font-family:var(--sans); letter-spacing:0.04em; text-transform:uppercase;">We Love IELTS</div>
+          <div class="work-placeholder cover-ielts" style="font-size:0.875rem; font-family:var(--sans); letter-spacing:0.08em; text-transform:uppercase;">We Love IELTS</div>
         </div>
       </div>
       <div class="work-info">
@@ -885,7 +894,7 @@
     <a href="activityhomepage.html" class="work-card fade-up">
       <div class="work-img">
         <div class="work-img-inner">
-          <div class="work-placeholder" style="background: #e9ecf0; width:100%; height:100%; font-size:0.875rem; color:#b8bfcc; display:flex; align-items:center; justify-content:center; font-family:var(--sans); letter-spacing:0.04em; text-transform:uppercase;">Activity Homepage</div>
+          <div class="work-placeholder cover-bsa1" style="font-size:0.875rem; font-family:var(--sans); letter-spacing:0.08em; text-transform:uppercase;">Voila · BSA1</div>
         </div>
       </div>
       <div class="work-info">
@@ -906,7 +915,7 @@
     <a href="ecommerce.html" class="work-card fade-up">
       <div class="work-img">
         <div class="work-img-inner">
-          <div class="work-placeholder" style="background: #f0ede9; width:100%; height:100%; font-size:0.875rem; color:#ccbfb5; display:flex; align-items:center; justify-content:center; font-family:var(--sans); letter-spacing:0.04em; text-transform:uppercase;">E-commerce</div>
+          <div class="work-placeholder cover-ecommerce" style="font-size:0.875rem; font-family:var(--sans); letter-spacing:0.08em; text-transform:uppercase;">E-commerce</div>
         </div>
       </div>
       <div class="work-info">
