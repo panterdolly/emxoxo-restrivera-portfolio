@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23000000'/><text x='50' y='68' text-anchor='middle' font-size='62' font-family='Inter, Arial, sans-serif' font-weight='700' fill='%23ffffff'>E</text></svg>">
 <title>Series — Em Restrivera</title>
+<meta name="description" content="Series UX case study: a co-founder platform designed around goal-based matching, idea protection, messaging, and in-app NDA signing." />
+<meta property="og:title" content="Series — UI/UX Case Study" />
+<meta property="og:description" content="A purpose-built platform for finding collaborators and protecting startup ideas." />
+<meta property="og:type" content="article" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CreativeWork","name":"Series UX Case Study","abstract":"A co-founder platform built around shared goals, idea protection, and trust.","author":{"@type":"Person","name":"Em Restrivera"},"about":["Co-founder matching","UX design","Trust design","Usability testing"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
@@ -19,7 +26,7 @@
   .cs-sidenav ul li a.active{color:var(--text);font-weight:500;border-right-color:var(--text)}
   .cs-main{padding:3.5rem 0 3.5rem 4rem}
   .img-upload-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.25rem;margin:2.5rem 0}
-  .img-upload-box{aspect-ratio:4/3;border:1.5px dashed var(--border);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.75rem;background:var(--surface);cursor:pointer;transition:all 0.2s ease;position:relative;overflow:hidden}
+  .img-upload-box{aspect-ratio:4/3;border:1.5px dashed var(--border);border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.75rem;background:var(--surface);cursor:pointer;transition:all 0.2s ease;position:relative;overflow:hidden}
   .img-upload-box:hover{border-color:var(--muted);background:var(--bg)}
   .img-upload-box input[type="file"]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
   .img-upload-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
@@ -64,9 +71,9 @@
     <span class="cs-tag">UX Design</span>
     <span class="cs-tag">Research</span>
   </div>
-  <p class="cs-reading-time">⏱ 7 min read</p>
+  <p class="cs-reading-time">⏱ 4 min read</p>
   <h1>Series</h1>
-  <p class="subtitle">An app connecting startup aspirants to share problem-solving interests across various business concepts — with built-in trust tools like in-app NDA signing.</p>
+  <p class="subtitle">A co-founder platform built around shared goals, idea protection, and trust.</p>
   <div class="cs-meta">
     <div class="cs-meta-item"><p class="cs-meta-label">Role</p><p class="cs-meta-value">Lead UI/UX Designer · Project Manager</p></div>
     <div class="cs-meta-item"><p class="cs-meta-label">Tools</p><p class="cs-meta-value">Figma · FigJam · Maze · Miro · Notion · Dovetail</p></div>
@@ -101,7 +108,7 @@
     <div class="cs-section fade-up" id="overview">
       <p class="cs-section-label">Overview</p>
       <h2>Great ideas fail without the right team — Series fixes that</h2>
-      <p>Series is a concept app for startup aspirants to find co-founders, protect their ideas, and build together. As <strong>Lead Designer and Project Manager</strong>, I led the end-to-end design across three prototype iterations and a final usability test.</p>
+      <p>Series helps startup aspirants find co-founders and share ideas safely. As <strong>Lead Designer and Project Manager</strong>, I led three prototypes and usability testing.</p>
       <ul class="cs-list">
         <li>Identified a gap no existing platform addressed: purpose-built co-founder matching</li>
         <li>Introduced an in-app NDA signing flow — directly solving users' fear of idea theft</li>
@@ -112,17 +119,17 @@
     <div class="cs-section fade-up" id="empathise">
       <p class="cs-section-label">Empathise</p>
       <h2>The tools exist — but none were built for this</h2>
-      <p>Through competitive analysis and user interviews, two pain points emerged consistently: <strong>finding goal-aligned collaborators</strong> and <strong>fear of sharing ideas online</strong>. LinkedIn was the most cited platform — but it's transactional, not collaborative. Posts seeking co-founders got buried, and the back-and-forth to establish trust was exhausting.</p>
+      <p>Research identified two barriers: finding goal-aligned collaborators and fearing idea theft. Existing platforms lacked both trust and structure.</p>
       <div class="problem-box">
         <p>Startup aspirants can't find like-minded collaborators through existing platforms — and fear of idea theft makes them reluctant to share openly.</p>
       </div>
-      <p>This dual problem — <strong>discoverability and trust</strong> — became the design north star for every major decision in Series.</p>
+      <p><strong>Discoverability and trust</strong> guided the entire product direction.</p>
     </div>
 
     <div class="cs-section fade-up" id="opportunities">
       <p class="cs-section-label">Identified opportunities</p>
       <h2>Three areas where Series could do what no existing platform does</h2>
-      <p>After synthesis, I mapped the opportunity space and identified three areas where a purpose-built platform could create real differentiation:</p>
+      <p>Three opportunities could differentiate the product:</p>
       <div class="opportunities">
         <div class="opportunity"><h4>Intent-first matching</h4><p>Unlike LinkedIn, Series would surface people based on shared startup goals and industry interests — not job titles. This shifts the mental model from "networking" to "building together."</p></div>
         <div class="opportunity"><h4>Built-in trust infrastructure</h4><p>An in-app NDA signing flow was a deliberate design choice to lower the emotional barrier to sharing ideas — giving users a structural safeguard before they open up about their concept.</p></div>
@@ -133,7 +140,7 @@
     <div class="cs-section fade-up" id="personas">
       <p class="cs-section-label">User personas</p>
       <h2>Three users, three very different barriers to collaboration</h2>
-      <p>My research surfaced three distinct user archetypes — each with unique motivations and blockers. Designing for all three required balancing simplicity with depth, and accessibility with sophistication.</p>
+      <p>Three personas reveal different motivations and barriers to collaboration.</p>
       <div class="personas">
         <div class="persona">
           <div class="persona-header">
@@ -175,13 +182,14 @@
             <div class="persona-section"><h5>Frustrations</h5><ul><li>Existing platforms feel complex and hard to navigate</li><li>Worries about putting his ideas online without protection</li></ul></div>
           </div>
         </div>
+      </div>
+    </div>
 
     <!-- IDEATION -->
     <div class="cs-section fade-up" id="ideation">
       <p class="cs-section-label">Ideation</p>
       <h2>The NDA wasn't an afterthought — it was the key design decision</h2>
-      <p>No existing platform addressed idea protection directly. I saw an opportunity to bake trust into the product architecture itself — making the NDA a <strong>confidence signal</strong>, not a legal add-on. This single feature meaningfully separated Series from every competitor.</p>
-      <p>I led HMW workshops that pushed the team beyond surface-level solutions:</p>
+      <p>I integrated idea protection into the product, making the NDA a <strong>confidence signal</strong>, not a legal add-on.</p>
       <div class="hmw">
         <div class="hmw-item">How might we <em>match aspirants based on shared goals — not just job titles or industries?</em></div>
         <div class="hmw-item">How might we <em>give users enough confidence to share their real idea with a stranger?</em></div>

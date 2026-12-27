@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23000000'/><text x='50' y='68' text-anchor='middle' font-size='62' font-family='Inter, Arial, sans-serif' font-weight='700' fill='%23ffffff'>E</text></svg>">
 <title>Voila — Em Restrivera</title>
+<meta name="description" content="Voila UX case study: how transparent activity recommendations improved comprehension and engagement for B1–B2 English learners." />
+<meta property="og:title" content="Voila — UI/UX Case Study" />
+<meta property="og:description" content="A transparent, personalised learning experience for secondary English learners." />
+<meta property="og:type" content="article" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CreativeWork","name":"Voila Activity Homepage UX Case Study","abstract":"Transparent recommendations helped B1–B2 English learners understand and engage with personalised activities.","author":{"@type":"Person","name":"Em Restrivera"},"about":["Education design","Personalisation","Usability testing","Design systems"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
@@ -19,7 +26,7 @@
   .cs-sidenav ul li a.active{color:var(--text);font-weight:500;border-right-color:var(--text)}
   .cs-main{padding:3.5rem 0 3.5rem 4rem}
   .img-upload-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.25rem;margin:2.5rem 0}
-  .img-upload-box{aspect-ratio:4/3;border:1.5px dashed var(--border);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.75rem;background:var(--surface);cursor:pointer;transition:all 0.2s ease;position:relative;overflow:hidden}
+  .img-upload-box{aspect-ratio:4/3;border:1.5px dashed var(--border);border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.75rem;background:var(--surface);cursor:pointer;transition:all 0.2s ease;position:relative;overflow:hidden}
   .img-upload-box:hover{border-color:var(--muted);background:var(--bg)}
   .img-upload-box input[type="file"]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
   .img-upload-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
@@ -64,9 +71,9 @@
     <span class="cs-tag">UX Design</span>
     <span class="cs-tag">Research</span>
   </div>
-  <p class="cs-reading-time">⏱ 7 min read</p>
+  <p class="cs-reading-time">⏱ 4 min read</p>
   <h1>Voila</h1>
-  <p class="subtitle">An online platform for B1-B2 English learners, offering numerous short activities to improve secondary learners' English skills — redesigned for transparency, trust, and engagement.</p>
+  <p class="subtitle">Clear, personalised activity recommendations for B1–B2 English learners.</p>
   <div class="cs-meta">
     <div class="cs-meta-item">
       <p class="cs-meta-label">Role</p>
@@ -97,11 +104,11 @@
     <ul>
       <li><a href="#overview">Overview</a></li>
       <li><a href="#empathise">Empathise</a></li>
-      <li><a href="#opportunity">Opportunity</a></li>
+      <li><a href="#opportunities">Opportunities</a></li>
       <li><a href="#personas">User personas</a></li>
       <li><a href="#ideation">Ideation</a></li>
-      <li><a href="#design">Design</a></li>
-      <li><a href="#testing">Testing</a></li>
+      <li><a href="#screens">Key screens</a></li>
+      <li><a href="#testing">Usability testing</a></li>
       <li><a href="#reflections">Reflections</a></li>
     </ul>
   </aside>
@@ -112,8 +119,8 @@
     <div class="cs-section fade-up" id="overview">
       <p class="cs-section-label">Overview</p>
       <h2>When users don't understand why — they don't engage</h2>
-      <p>Voila is an English online platform developed by Cambridge University Press & Assessment for non-native speakers at a CEFR level of B1–B2. It helps learners improve their English skills through short, accessible activities.</p>
-      <p>As <strong>Lead UI/UX Designer</strong>, I was tasked with redesigning the activity homepage — specifically addressing a transparency problem: learners were being shown recommended activities after completing an anchor test, but had no understanding of why those activities were recommended for them.</p>
+      <p>Voila is a Cambridge English platform for B1–B2 secondary learners. Learners receive short activities based on an anchor test.</p>
+      <p>As <strong>Lead UI/UX Designer</strong>, I redesigned the activity homepage to explain why activities were recommended.</p>
       <ul class="cs-list">
         <li>Applied the concept of "labor perception bias" to explain recommendations and build trust</li>
         <li>Redesigned the activity homepage to improve clarity, transparency, and first-activity engagement</li>
@@ -125,21 +132,21 @@
     <div class="cs-section fade-up" id="empathise">
       <p class="cs-section-label">Empathise</p>
       <h2>Recommended — but why?</h2>
-      <p>After learners completed the anchor test and viewed their results, they were directed to the activity homepage showing recommended activities. The problem was clear: <strong>there was no explanation of why these activities were selected</strong> for them specifically.</p>
-      <p>This lack of transparency undermined user trust and reduced engagement. Learners who don't understand the logic behind a recommendation are far less likely to act on it — especially in an educational context where trust in the system directly impacts motivation.</p>
+      <p>After the anchor test, learners saw recommended activities without knowing why they were selected.</p>
+      <p>Without context, learners were less likely to trust the system or begin a new activity.</p>
 
       <div class="problem-box">
         <p>Users directed to the activity homepage after their anchor test see recommended activities — but with no transparency on why these activities were selected for them.</p>
       </div>
 
-      <p>The solution needed to enhance transparency, increase user trust, and improve engagement — all without adding complexity to an already multi-step flow.</p>
+      <p>The solution needed to add clarity without slowing the learning flow.</p>
     </div>
 
     <!-- OPPORTUNITY -->
-    <div class="cs-section fade-up" id="opportunity">
-      <p class="cs-section-label">Opportunity</p>
+    <div class="cs-section fade-up" id="opportunities">
+      <p class="cs-section-label">Identified opportunities</p>
       <h2>Trust is built when users see the work behind the result</h2>
-      <p>By applying the concept of <strong>labor perception bias</strong> — the idea that people trust and value things more when they can see the underlying work or reasoning behind them — I saw an opportunity to redesign the recommendation experience in a way that made the system feel fair, transparent, and personal.</p>
+      <p>I used <strong>labor perception bias</strong>: people trust recommendations more when they can see the reasoning behind them.</p>
       <div class="opportunities">
         <div class="opportunity">
           <h4>Explain the recommendation</h4>
@@ -160,7 +167,7 @@
     <div class="cs-section fade-up" id="personas">
       <p class="cs-section-label">User personas</p>
       <h2>Two learners, two different barriers to engagement</h2>
-      <p>The research surfaced two distinct learner profiles — a young student seeking clarity and simplicity, and an older student frustrated by confusing UI patterns and unclear feedback.</p>
+      <p>Two learners revealed a shared need for clearer feedback and simpler decisions.</p>
       <div class="personas">
         <div class="persona">
           <div class="persona-header">
@@ -219,7 +226,7 @@
     <div class="cs-section fade-up" id="ideation">
       <p class="cs-section-label">Ideation</p>
       <h2>Designing for clarity and trust from the first interaction</h2>
-      <p>The ideation phase was guided by two focused How Might We questions that addressed both the transparency problem and the engagement drop-off:</p>
+      <p>Ideation focused on two opportunities:</p>
       <div class="hmw">
         <div class="hmw-item">How might we <em>improve the clarity of the purpose of recommended activities for learners?</em></div>
         <div class="hmw-item">How might we <em>increase the number of learners who take their first activity?</em></div>
@@ -228,8 +235,8 @@
     </div>
 
     <!-- DESIGN -->
-    <div class="cs-section fade-up" id="design">
-      <p class="cs-section-label">Design</p>
+    <div class="cs-section fade-up" id="screens">
+      <p class="cs-section-label">Key screens</p>
       <h2>From lo-fi to hi-fidelity — explaining the recommendation</h2>
       <p>The design process moved through low-fidelity wireframes to establish the layout and information hierarchy, followed by high-fidelity designs applying Cambridge One Design System tokens, typography, and colour.</p>
 

@@ -6,6 +6,21 @@
 <!-- 👇 Put favicon here -->
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23000000'/><text x='50' y='68' text-anchor='middle' font-size='62' font-family='Inter, Arial, sans-serif' font-weight='700' fill='%23ffffff'>E</text></svg>">
 <title>Em Restrivera — UI/UX Designer</title>
+<meta name="description" content="Em Restrivera is a UI/UX designer in Manila specialising in user research, accessible product design, and end-to-end digital experiences for education and service platforms." />
+<meta name="keywords" content="UI/UX designer, product designer, user experience research, accessibility, Manila, Philippines, Cambridge, STQRY" />
+<meta property="og:title" content="Em Restrivera — UI/UX Designer" />
+<meta property="og:description" content="Selected UI/UX case studies focused on research, accessibility, and measurable product outcomes." />
+<meta property="og:type" content="website" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Em Restrivera",
+  "jobTitle": "UI/UX Designer",
+  "address": {"@type":"PostalAddress","addressLocality":"Manila","addressCountry":"PH"},
+  "knowsAbout": ["UI/UX design","Product design","User research","Accessibility","Design systems"]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
@@ -13,43 +28,44 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --bg: #ffffff;
-    --surface: #f5f5f3;
-    --text: #111110;
-    --muted: #3d3d39;
-    --subtle: #6b6b66;
-    --border: #e2e1dc;
-    --accent: #111110;
-    --tag-bg: #eeede9;
-    --tag-text: #3d3d39;
-    --serif: 'Inter', system-ui, sans-serif;
-    --sans: 'DM Sans', system-ui, sans-serif;
-    --transition: 0.22s ease;
+    --bg: #f5f5f7;
+    --surface: #ffffff;
+    --text: #1d1d1f;
+    --muted: #424245;
+    --subtle: #86868b;
+    --border: rgba(0, 0, 0, 0.09);
+    --accent: #0071e3;
+    --tag-bg: #e8e8ed;
+    --tag-text: #424245;
+    --serif: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+    --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    --transition: 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    --radius: 20px;
   }
 
   html.dark {
-    --bg: #111110;
-    --surface: #1a1a18;
-    --text: #f0efeb;
-    --muted: #a8a8a2;
-    --subtle: #6b6b66;
-    --border: #2e2e2b;
-    --accent: #f0efeb;
-    --tag-bg: #2a2a27;
-    --tag-text: #a8a8a2;
+    --bg: #000000;
+    --surface: #1c1c1e;
+    --text: #f5f5f7;
+    --muted: #c7c7cc;
+    --subtle: #98989f;
+    --border: rgba(255, 255, 255, 0.11);
+    --accent: #2997ff;
+    --tag-bg: #2c2c2e;
+    --tag-text: #c7c7cc;
   }
 
   html.dark nav {
-    background: rgba(17,17,16,0.92);
+    background: rgba(28,28,30,0.78);
   }
 
   html.dark .btn-primary {
-    background: #f0efeb;
-    color: #111110;
+    background: #2997ff;
+    color: #ffffff;
   }
 
   html.dark .btn-primary:hover {
-    background: #d8d7d3;
+    background: #147bd1;
   }
 
   html.dark .work-card:hover {
@@ -71,6 +87,9 @@
     justify-content: center;
     color: var(--subtle);
     transition: color var(--transition);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
   }
   #theme-toggle:hover { color: var(--text); }
 
@@ -93,9 +112,11 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 1.25rem 3rem;
-    background: rgba(250,250,248,0.88);
-    backdrop-filter: blur(12px);
+    min-height: 64px;
+    padding: 0.5rem 3rem;
+    background: rgba(245,245,247,0.78);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
     border-bottom: 1px solid var(--border);
   }
 
@@ -114,31 +135,25 @@
   }
 
   .nav-links a {
-    font-size: 0.9375rem;
-    font-weight: 400;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.875rem;
+    font-weight: 500;
     color: var(--muted);
     text-decoration: none;
-    letter-spacing: 0.01em;
+    letter-spacing: -0.01em;
     transition: color var(--transition);
     position: relative;
-    padding-bottom: 2px;
+    padding: 0 0.25rem;
   }
 
-  .nav-links a::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 0%;
-    height: 1.5px;
-    background: var(--text);
-    transition: width 0.3s ease;
-  }
+  .nav-links a::after { display: none; }
 
   .nav-links a:hover { color: var(--text); }
   .nav-links a:hover::after { width: 100%; }
   .nav-links a.active { color: var(--text); font-weight: 500; }
-  .nav-links a.active::after { width: 100%; }
+  .nav-links a.active::after { display: none; }
 
   .nav-linkedin {
     color: var(--text) !important;
@@ -234,7 +249,8 @@
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    padding: 0.75rem 1.75rem;
+    min-height: 44px;
+    padding: 0.75rem 1.5rem;
     font-family: var(--sans);
     font-size: 0.9375rem;
     font-weight: 500;
@@ -252,9 +268,9 @@
   }
 
   .btn-primary:hover {
-    background: #333330;
+    background: #147bd1;
     transform: translateY(-1px);
-    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    box-shadow: 0 8px 20px rgba(0,113,227,0.18);
   }
 
   .btn-outline {
@@ -271,7 +287,7 @@
 
   /* SECTION */
   section {
-    padding: 6rem 3rem;
+    padding: 7rem 3rem;
     max-width: 1100px;
     margin: 0 auto;
   }
@@ -395,17 +411,18 @@
     text-decoration: none;
     color: inherit;
     display: block;
-    border: 1px solid #ebebE7;
+    border: 1px solid var(--border);
+    background: var(--surface);
     transition: all 0.3s ease;
     position: relative;
     overflow: hidden;
-    border-radius: 16px;
+    border-radius: var(--radius);
   }
 
   .work-card:hover {
-    border-color: #d4d3ce;
-    transform: translateY(-6px);
-    box-shadow: 0 20px 48px rgba(0,0,0,0.06);
+    border-color: var(--border);
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(0,0,0,0.10);
   }
 
   .work-card:hover .work-img-inner {
@@ -656,7 +673,7 @@
   /* RESPONSIVE */
   @media (max-width: 768px) {
     nav { padding: 1rem 1.5rem; }
-    .nav-links { gap: 1.25rem; }
+    .nav-links { display: none; }
     section { padding: 4rem 1.5rem; }
     .hero { padding: 7rem 1.5rem 4rem; }
     .hero h1 { white-space: normal; font-size: clamp(1.5rem, 6vw, 2rem); }
@@ -706,6 +723,24 @@
   @keyframes blink {
     0%, 100% { opacity: 1; }
     50% { opacity: 0; }
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  .cursor-glow { display: none; }
+  #scroll-progress { background: var(--accent) !important; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 </style>
 </head>
@@ -777,8 +812,8 @@
             <span class="work-tag">Research</span>
           </div>
           <p class="work-title">Faveway</p>
-          <p class="work-desc">An iOS app offering quick emergency, daily assistance, and job opportunities.</p>
-          <p class="work-time">⏱ 7 min read</p>
+          <p class="work-desc">A trust-first iOS service app for emergency help and everyday tasks.</p>
+          <p class="work-time">⏱ 4 min read</p>
         </div>
         <span class="work-arrow">↗</span>
       </div>
@@ -798,8 +833,8 @@
             <span class="work-tag">Research</span>
           </div>
           <p class="work-title">Series</p>
-          <p class="work-desc">An app connecting startup aspirants to share problem-solving interests across various business concepts.</p>
-          <p class="work-time">⏱ 7 min read</p>
+          <p class="work-desc">A co-founder platform built around shared goals, idea protection, and trust.</p>
+          <p class="work-time">⏱ 4 min read</p>
         </div>
         <span class="work-arrow">↗</span>
       </div>
@@ -819,8 +854,8 @@
             <span class="work-tag">Research</span>
           </div>
           <p class="work-title">Voila</p>
-          <p class="work-desc">An online platform for B1-B2 English learners, offering numerous short activities to improve secondary learners' English skills.</p>
-          <p class="work-time">⏱ 7 min read</p>
+          <p class="work-desc">Made personalised activity recommendations clear and trustworthy for B1–B2 learners.</p>
+          <p class="work-time">⏱ 4 min read</p>
         </div>
         <span class="work-arrow">↗</span>
       </div>
@@ -840,8 +875,8 @@
             <span class="work-tag">Research</span>
           </div>
           <p class="work-title">We Love IELTS — Material Card</p>
-          <p class="work-desc">Enhanced material card accessibility ensures inclusivity, accommodating diverse user needs effectively.</p>
-          <p class="work-time">⏱ 7 min read</p>
+          <p class="work-desc">Improved readability and accessibility across IELTS study material cards.</p>
+          <p class="work-time">⏱ 3 min read</p>
         </div>
         <span class="work-arrow">↗</span>
       </div>
@@ -861,8 +896,8 @@
             <span class="work-tag">Research</span>
           </div>
           <p class="work-title">Voila — BSA1 Reading Activity</p>
-          <p class="work-desc">Redesigning the BSA1 reading activity flow to reduce drop-offs and deliver a faster, more engaging learning experience.</p>
-          <p class="work-time">⏱ 7 min read</p>
+          <p class="work-desc">Reduced pre-activity friction for a faster, more engaging English reading experience.</p>
+          <p class="work-time">⏱ 4 min read</p>
         </div>
         <span class="work-arrow">↗</span>
       </div>

@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23000000'/><text x='50' y='68' text-anchor='middle' font-size='62' font-family='Inter, Arial, sans-serif' font-weight='700' fill='%23ffffff'>E</text></svg>">
 <title>We Love IELTS Material Card — Em Restrivera</title>
+<meta name="description" content="We Love IELTS material card UX case study: improving readability, visual hierarchy, and accessibility within the Cambridge One Design System." />
+<meta property="og:title" content="We Love IELTS — Material Card Case Study" />
+<meta property="og:description" content="A more readable and accessible learning card for IELTS students." />
+<meta property="og:type" content="article" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CreativeWork","name":"We Love IELTS Material Card UX Case Study","abstract":"A clearer and more accessible material card for IELTS learners.","author":{"@type":"Person","name":"Em Restrivera"},"about":["Accessibility","Visual hierarchy","Design systems","Usability testing"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
@@ -19,7 +26,7 @@
   .cs-sidenav ul li a.active{color:var(--text);font-weight:500;border-right-color:var(--text)}
   .cs-main{padding:3.5rem 0 3.5rem 4rem}
   .img-upload-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.25rem;margin:2.5rem 0}
-  .img-upload-box{aspect-ratio:4/3;border:1.5px dashed var(--border);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.75rem;background:var(--surface);cursor:pointer;transition:all 0.2s ease;position:relative;overflow:hidden}
+  .img-upload-box{aspect-ratio:4/3;border:1.5px dashed var(--border);border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.75rem;background:var(--surface);cursor:pointer;transition:all 0.2s ease;position:relative;overflow:hidden}
   .img-upload-box:hover{border-color:var(--muted);background:var(--bg)}
   .img-upload-box input[type="file"]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
   .img-upload-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
@@ -64,9 +71,9 @@
     <span class="cs-tag">UX Design</span>
     <span class="cs-tag">Research</span>
   </div>
-  <p class="cs-reading-time">⏱ 7 min read</p>
+  <p class="cs-reading-time">⏱ 3 min read</p>
   <h1>We Love IELTS — Material Card</h1>
-  <p class="subtitle">Enhanced material card accessibility ensures inclusivity, accommodating diverse user needs effectively — redesigned within the Cambridge One Design System.</p>
+  <p class="subtitle">A clearer, more accessible material card for IELTS learners.</p>
   <div class="cs-meta">
     <div class="cs-meta-item">
       <p class="cs-meta-label">Role</p>
@@ -97,11 +104,11 @@
     <ul>
       <li><a href="#overview">Overview</a></li>
       <li><a href="#empathise">Empathise</a></li>
-      <li><a href="#opportunity">Opportunity</a></li>
+      <li><a href="#opportunities">Opportunities</a></li>
       <li><a href="#personas">User personas</a></li>
       <li><a href="#ideation">Ideation</a></li>
-      <li><a href="#design">Design</a></li>
-      <li><a href="#testing">Testing</a></li>
+      <li><a href="#screens">Key screens</a></li>
+      <li><a href="#testing">Usability testing</a></li>
       <li><a href="#reflections">Reflections</a></li>
     </ul>
   </aside>
@@ -112,8 +119,8 @@
     <div class="cs-section fade-up" id="overview">
       <p class="cs-section-label">Overview</p>
       <h2>Making study materials easier to read — for every type of learner</h2>
-      <p>We Love IELTS is an English platform developed by Cambridge University Press & Assessment for IELTS takers. It provides test guidance and study tips from IELTS experts, teachers, and students through lessons, podcasts, videos, and quizzes.</p>
-      <p>As UI/UX Designer, I was tasked with redesigning the WLI material card — a core UI component used across the platform to surface learning content. The card was cluttered, hard to read, and creating friction for users trying to find what they needed.</p>
+      <p>We Love IELTS provides study support for IELTS candidates. The material card is a core component used to browse lessons, podcasts, videos, and quizzes.</p>
+      <p>As UI/UX Designer, I redesigned the card to reduce clutter and improve readability within the Cambridge One Design System.</p>
       <ul class="cs-list">
         <li>Identified readability and clutter as the core usability problem with the existing card</li>
         <li>Redesigned the component within the Cambridge One Design System and branding guidelines</li>
@@ -125,21 +132,21 @@
     <div class="cs-section fade-up" id="empathise">
       <p class="cs-section-label">Empathise</p>
       <h2>Almost unreadable — and users noticed</h2>
-      <p>The research phase centred on a single critical question: what challenges do users face when reading the text on the WLI material card?</p>
-      <p>The answer was clear and consistent: the existing card was <strong>almost unreadable and too busy</strong>. Thumbnail text was overlapping with other text elements, creating a visually cluttered environment that made it hard for learners to quickly identify and access the content they needed.</p>
+      <p>Research focused on whether learners could quickly read and identify study materials.</p>
+      <p>Users found the existing card <strong>busy and hard to read</strong>, with overlapping text and unclear hierarchy.</p>
 
       <div class="problem-box">
         <p>Users struggle to read WLI material cards due to poor readability and excessive clutter — overlapping thumbnail text creates a busy, nearly unreadable visual environment.</p>
       </div>
 
-      <p>This wasn't just an aesthetic issue. For IELTS learners — many of whom are already managing the pressure of exam preparation — a confusing UI adds unnecessary friction to an already demanding process.</p>
+      <p>For IELTS candidates, this was more than an aesthetic issue—it added friction to exam preparation.</p>
     </div>
 
     <!-- OPPORTUNITY -->
-    <div class="cs-section fade-up" id="opportunity">
-      <p class="cs-section-label">Opportunity</p>
+    <div class="cs-section fade-up" id="opportunities">
+      <p class="cs-section-label">Identified opportunities</p>
       <h2>A cleaner card means better learning outcomes</h2>
-      <p>The opportunity was clear: redesign the WLI material card to enhance readability and reduce clutter. By creating a cleaner, more user-friendly interface, learners would be able to easily access and understand the information — significantly improving their overall experience and engagement with the material.</p>
+      <p>The opportunity was to improve readability and help learners identify relevant materials quickly.</p>
       <div class="opportunities">
         <div class="opportunity">
           <h4>Improve readability</h4>
@@ -160,7 +167,7 @@
     <div class="cs-section fade-up" id="personas">
       <p class="cs-section-label">User personas</p>
       <h2>Two very different learners, one shared frustration</h2>
-      <p>Despite their different backgrounds and motivations, both personas experienced the same core problem: the card was hard to read and made finding the right material frustrating.</p>
+      <p>Different backgrounds, the same barrier: finding the right material took too much effort.</p>
       <div class="personas">
         <div class="persona">
           <div class="persona-header">
@@ -228,8 +235,8 @@
     </div>
 
     <!-- DESIGN -->
-    <div class="cs-section fade-up" id="design">
-      <p class="cs-section-label">Design</p>
+    <div class="cs-section fade-up" id="screens">
+      <p class="cs-section-label">Key screens</p>
       <h2>From lo-fi to hi-fidelity — within brand constraints</h2>
       <p>The design process moved through two key stages: low-fidelity wireframes to establish layout and hierarchy, followed by high-fidelity designs that applied the Cambridge One Design System tokens, typography, and colour palette.</p>
 

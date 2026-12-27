@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23000000'/><text x='50' y='68' text-anchor='middle' font-size='62' font-family='Inter, Arial, sans-serif' font-weight='700' fill='%23ffffff'>E</text></svg>">
 <title>Voila BSA1 Reading Activity — Em Restrivera</title>
+<meta name="description" content="BSA1 reading activity UX case study: reducing pre-activity friction and improving completion speed and feedback for B1–B2 English learners." />
+<meta property="og:title" content="Voila BSA1 Reading Activity — UI/UX Case Study" />
+<meta property="og:description" content="A faster, clearer reading activity experience for secondary English learners." />
+<meta property="og:type" content="article" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CreativeWork","name":"Voila BSA1 Reading Activity UX Case Study","abstract":"A faster and clearer reading activity that reduced pre-activity friction for B1–B2 English learners.","author":{"@type":"Person","name":"Em Restrivera"},"about":["Activity design","Education UX","Usability testing","Design systems"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
@@ -19,7 +26,7 @@
   .cs-sidenav ul li a.active{color:var(--text);font-weight:500;border-right-color:var(--text)}
   .cs-main{padding:3.5rem 0 3.5rem 4rem}
   .img-upload-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.25rem;margin:2.5rem 0}
-  .img-upload-box{aspect-ratio:4/3;border:1.5px dashed var(--border);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.75rem;background:var(--surface);cursor:pointer;transition:all 0.2s ease;position:relative;overflow:hidden}
+  .img-upload-box{aspect-ratio:4/3;border:1.5px dashed var(--border);border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.75rem;background:var(--surface);cursor:pointer;transition:all 0.2s ease;position:relative;overflow:hidden}
   .img-upload-box:hover{border-color:var(--muted);background:var(--bg)}
   .img-upload-box input[type="file"]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
   .img-upload-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
@@ -67,9 +74,9 @@
     <span class="cs-tag">UX Design</span>
     <span class="cs-tag">Research</span>
   </div>
-  <p class="cs-reading-time">⏱ 7 min read</p>
+  <p class="cs-reading-time">⏱ 4 min read</p>
   <h1>Voila — BSA1 Reading Activity</h1>
-  <p class="subtitle">Practice your English skills anytime, anywhere — redesigning the BSA1 reading activity flow to reduce drop-offs, streamline the learner journey, and deliver a more engaging experience.</p>
+  <p class="subtitle">A faster, clearer reading activity for B1–B2 English learners.</p>
   <div class="cs-meta">
     <div class="cs-meta-item">
       <p class="cs-meta-label">Role</p>
@@ -98,11 +105,11 @@
     <ul>
       <li><a href="#overview">Overview</a></li>
       <li><a href="#empathise">Empathise</a></li>
-      <li><a href="#opportunity">Opportunity</a></li>
+      <li><a href="#opportunities">Opportunities</a></li>
       <li><a href="#personas">User personas</a></li>
       <li><a href="#ideation">Ideation</a></li>
-      <li><a href="#design">Design</a></li>
-      <li><a href="#testing">Testing</a></li>
+      <li><a href="#screens">Key screens</a></li>
+      <li><a href="#testing">Usability testing</a></li>
       <li><a href="#reflections">Reflections</a></li>
     </ul>
   </aside>
@@ -113,8 +120,8 @@
     <div class="cs-section fade-up" id="overview">
       <p class="cs-section-label">Overview</p>
       <h2>Too many steps before the real learning begins</h2>
-      <p>This project focused on improving the current journey of the BSA1 reading activity — one of the core activity types within Voila, Cambridge UP&A's English learning platform for B1–B2 secondary learners.</p>
-      <p>As <strong>Lead UI/UX Designer</strong>, I led the full exploration and redesign — from identifying drop-off patterns in the existing flow to delivering a new activity experience that was tested with real learners in Cambridge partner schools in Brazil.</p>
+      <p>BSA1 is a core reading activity on Voila, a Cambridge English platform for B1–B2 secondary learners.</p>
+      <p>As <strong>Lead UI/UX Designer</strong>, I found drop-offs in the existing flow and tested a streamlined redesign with Cambridge partner schools in Brazil.</p>
       <ul class="cs-list">
         <li>Identified a critical drop-off pattern caused by excessive pre-screens before learners reached the actual activity</li>
         <li>Redesigned the BSA1 activity flow to be faster, cleaner, and more engaging</li>
@@ -126,21 +133,21 @@
     <div class="cs-section fade-up" id="empathise">
       <p class="cs-section-label">Empathise</p>
       <h2>Users were dropping off before they even started</h2>
-      <p>The research phase centred on a key question: <strong>what are the major pain points learners encounter while using our activities?</strong></p>
-      <p>Through analysis of the existing live activity flow, the answer became clear: learners were required to cross a series of pre-screens before reaching the actual content. Each screen required an action — and the cumulative effect of these steps was fatigue, frustration, and drop-off after completing just one activity.</p>
+      <p>Research focused on a key question: <strong>what slows learners down?</strong></p>
+      <p>The activity required several pre-screens before learning began. These repeated actions caused fatigue and drop-off.</p>
 
       <div class="problem-box">
         <p>Users are dropping off after completing only one activity — forced to navigate multiple pre-screens before accessing live content makes the current process tiring and inefficient.</p>
       </div>
 
-      <p>The feedback system within the existing BSA1 activity also contained very basic information, providing little value to the learner and offering no incentive to continue. Both issues needed to be addressed together.</p>
+      <p>Basic feedback also gave learners little reason to continue. The flow and feedback needed to improve together.</p>
     </div>
 
     <!-- OPPORTUNITY -->
-    <div class="cs-section fade-up" id="opportunity">
-      <p class="cs-section-label">Opportunity</p>
+    <div class="cs-section fade-up" id="opportunities">
+      <p class="cs-section-label">Identified opportunities</p>
       <h2>Remove the friction — keep the learning</h2>
-      <p>By optimising the flow and creating a more engaging experience, learners would be able to move through activities faster — spending more time learning and less time navigating. This would also generate more data for the platform's calibration engine, creating a better experience over time.</p>
+      <p>A shorter flow would give learners more learning time and help the calibration system collect richer data.</p>
       <div class="opportunities">
         <div class="opportunity">
           <h4>Streamline the pre-activity flow</h4>
@@ -161,7 +168,7 @@
     <div class="cs-section fade-up" id="personas">
       <p class="cs-section-label">User personas</p>
       <h2>Two learners with one shared frustration</h2>
-      <p>The same two personas that surfaced across the Voila platform research were central to this project — both experiencing the same core problem: too much friction before reaching the actual learning content.</p>
+      <p>Two learners shared the same barrier: too much friction before meaningful learning began.</p>
       <div class="personas">
         <div class="persona">
           <div class="persona-header">
@@ -220,7 +227,7 @@
     <div class="cs-section fade-up" id="ideation">
       <p class="cs-section-label">Ideation</p>
       <h2>Designing for speed, clarity, and continuity</h2>
-      <p>The ideation phase was grounded in three How Might We questions — each addressing a different dimension of the drop-off problem:</p>
+      <p>Ideation addressed speed, motivation, and feedback:</p>
       <div class="hmw">
         <div class="hmw-item">How might we <em>improve the user experience within the bitesize activities to reduce fatigue and drop-off?</em></div>
         <div class="hmw-item">How might we <em>increase the average number of activities taken by each learner to gather more calibration data?</em></div>
@@ -230,8 +237,8 @@
     </div>
 
     <!-- DESIGN -->
-    <div class="cs-section fade-up" id="design">
-      <p class="cs-section-label">Design</p>
+    <div class="cs-section fade-up" id="screens">
+      <p class="cs-section-label">Key screens</p>
       <h2>From lo-fi to hi-fidelity — built for speed and clarity</h2>
       <p>The design process moved through low-fidelity wireframes to map the new streamlined flow, followed by high-fidelity designs applying the Cambridge One Design System tokens, typography, and colour.</p>
 
