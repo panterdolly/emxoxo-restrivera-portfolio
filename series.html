@@ -24,14 +24,7 @@
   .cs-sidenav ul li a{display:block;font-size:0.9rem;color:var(--subtle);text-decoration:none;padding:0.65rem 1.25rem 0.65rem 0;border-right:2px solid transparent;transition:all 0.2s ease;line-height:1.5;text-align:right}
   .cs-sidenav ul li a:hover{color:var(--text);border-right-color:var(--text)}
   .cs-sidenav ul li a.active{color:var(--text);font-weight:500;border-right-color:var(--text)}
-  .cs-main{padding:3.5rem 0 3.5rem 4rem}
-  .img-upload-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.25rem;margin:2.5rem 0}
-  .img-upload-box{aspect-ratio:4/3;border:1.5px dashed var(--border);border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.75rem;background:var(--surface);cursor:pointer;transition:all 0.2s ease;position:relative;overflow:hidden}
-  .img-upload-box:hover{border-color:var(--muted);background:var(--bg)}
-  .img-upload-box input[type="file"]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
-  .img-upload-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
-  .img-upload-box .upload-icon{font-size:1.75rem;color:var(--subtle)}
-  .img-upload-box .upload-label{font-size:0.875rem;color:var(--subtle);text-align:center;line-height:1.5;padding:0 1.25rem}
+  .cs-main{padding:3.5rem 0 3.5rem 4rem;min-width:0}
   .confidential-box{background:var(--surface);border:1px dashed var(--border);border-radius:4px;padding:1.5rem 2rem;margin:2rem 0;display:flex;align-items:center;gap:0.75rem}
   .confidential-box span{font-size:0.9375rem;color:var(--subtle);font-style:italic}
   @media(max-width:768px){.cs-layout{grid-template-columns:1fr;padding:0 1.5rem}.cs-sidenav{display:none}.cs-main{padding:2rem 0}}
@@ -61,17 +54,14 @@
   </div>
 </nav>
 
-<div class="cs-cover fade-up">
-  <div class="cs-cover-img cover-series">Series</div>
-
 <div class="cs-hero fade-up">
   <a href="index.html" class="cs-back">← Back to all work</a>
   <div class="cs-tags">
+    <span class="cs-tag" aria-label="Estimated reading time: 4 minutes">⏱ 4 min read</span>
     <span class="cs-tag">UI Design</span>
     <span class="cs-tag">UX Design</span>
     <span class="cs-tag">Research</span>
   </div>
-  <p class="cs-reading-time">⏱ 4 min read</p>
   <h1>Series</h1>
   <p class="subtitle">A co-founder platform built around shared goals, idea protection, and trust.</p>
   <div class="cs-meta">
@@ -80,9 +70,6 @@
     <div class="cs-meta-item"><p class="cs-meta-label">Process</p><p class="cs-meta-value">Empathise · Discovery · Ideation · Prototype · Testing</p></div>
     <div class="cs-meta-item"><p class="cs-meta-label">Type</p><p class="cs-meta-value">Concept App · Personal Project</p></div>
   </div>
-</div>
-
-
 </div>
 
 <div class="cs-layout">
@@ -96,7 +83,7 @@
       <li><a href="#opportunities">Opportunities</a></li>
       <li><a href="#personas">User personas</a></li>
       <li><a href="#ideation">Ideation</a></li>
-      <li><a href="#screens">Key screens</a></li>
+      <li><a href="#screens">Prototype scope</a></li>
       <li><a href="#testing">Usability testing</a></li>
       <li><a href="#reflections">Reflections</a></li>
     </ul>
@@ -124,6 +111,10 @@
         <p>Startup aspirants can't find like-minded collaborators through existing platforms — and fear of idea theft makes them reluctant to share openly.</p>
       </div>
       <p><strong>Discoverability and trust</strong> guided the entire product direction.</p>
+      <figure class="cs-figure">
+        <img src="assets/series/research-empathise.jpg" alt="Research diagram mapping startup aspirants' challenges, including limited networks, fragmented platforms, financial constraints, idea security, and unclear purpose" loading="lazy" decoding="async" />
+        <figcaption>Research themes that shaped the need for a dedicated, trusted collaboration platform.</figcaption>
+      </figure>
     </div>
 
     <div class="cs-section fade-up" id="opportunities">
@@ -144,7 +135,7 @@
       <div class="personas">
         <div class="persona">
           <div class="persona-header">
-            <div class="persona-avatar">LD</div>
+            <img class="persona-avatar persona-photo persona-photo-series-lara" src="assets/series/persona-lara.jpg" alt="Portrait representing Lara Doe" loading="lazy" decoding="async" />
             <div style="display:flex;flex-direction:column;gap:2px;">
               <p class="persona-name">Lara Doe</p>
               <p class="persona-role">Student, 16 · Aspiring Builder</p>
@@ -157,7 +148,7 @@
           </div>
         </div><div class="persona">
           <div class="persona-header">
-            <div class="persona-avatar">AS</div>
+            <img class="persona-avatar persona-photo persona-photo-series-alfred" src="assets/series/persona-alfred.png" alt="Portrait representing Alfred Sullyvan" loading="lazy" decoding="async" />
             <div style="display:flex;flex-direction:column;gap:2px;">
               <p class="persona-name">Alfred Sullyvan</p>
               <p class="persona-role">CMO, 30 · Aspiring Co-Founder</p>
@@ -170,7 +161,7 @@
           </div>
         </div><div class="persona">
           <div class="persona-header">
-            <div class="persona-avatar">DL</div>
+            <img class="persona-avatar persona-photo persona-photo-series-david" src="assets/series/persona-david.png" alt="Portrait representing David Lee" loading="lazy" decoding="async" />
             <div style="display:flex;flex-direction:column;gap:2px;">
               <p class="persona-name">David Lee</p>
               <p class="persona-role">Entrepreneur, 50 · Veteran Builder</p>
@@ -195,19 +186,129 @@
         <div class="hmw-item">How might we <em>give users enough confidence to share their real idea with a stranger?</em></div>
         <div class="hmw-item">How might we <em>protect users' concepts structurally — so trust is designed in, not assumed?</em></div>
       </div>
+      <h3 class="cs-subheading">Low-fidelity exploration</h3>
+      <figure class="cs-figure">
+        <img src="assets/series/low-fidelity.png" alt="Low-fidelity Series wireframes mapping onboarding, discovery, messaging, and NDA flows" loading="lazy" decoding="async" />
+        <figcaption>Early wireframes mapping the collaboration journey before the V3 high-fidelity prototype.</figcaption>
+      </figure>
     </div>
 
     <div class="cs-section fade-up" id="screens">
-      <p class="cs-section-label">Key screens</p>
-      <h2>A complete flow from signup to collaboration (V3 HiFi)</h2>
-      <p>After two earlier lo-fi iterations, V3 represented the first full hi-fidelity prototype tested with real users. Key flows included account creation, feed-based discovery, direct messaging, and the NDA signing flow.</p>
-      <div class="screens">
-        <div class="screen-group"><h4>Create account</h4><div class="screen-placeholder">Add registration screens here</div></div>
-        <div class="screen-group"><h4>Login</h4><div class="screen-placeholder">Add login screen here</div></div>
-        <div class="screen-group"><h4>News feed — reach out through a post</h4><div class="screen-placeholder">Add feed + application screens here</div></div>
-        <div class="screen-group"><h4>Bottom navigation & message access</h4><div class="screen-placeholder">Add navigation + messaging screens here</div></div>
-        <div class="screen-group"><h4>NDA access & signing flow</h4><div class="screen-placeholder">Add NDA notification + signing screens here</div></div>
-      </div>
+      <p class="cs-section-label">Prototype scope</p>
+      <h2>Flows covered in the V3 hi-fi prototype</h2>
+      <p>After two earlier lo-fi iterations, V3 was the first high-fidelity prototype tested with users. The original screens are preserved below as context while a refreshed mobile UI is developed.</p>
+      <ul class="cs-list">
+        <li>Account creation and login</li>
+        <li>Feed-based co-founder discovery and direct messaging</li>
+        <li>NDA access and signing</li>
+      </ul>
+      <details class="original-ui-details">
+        <summary>
+          <span>Explore the original screens and visual direction</span>
+          <span class="original-ui-year">Designed in 2025</span>
+        </summary>
+        <h3 class="cs-subheading">Original concept overview</h3>
+        <figure class="cs-figure">
+          <img src="assets/series/original-hero.jpg" alt="Three Series mobile app screens from the original concept" loading="lazy" decoding="async" />
+          <figcaption>Original Series mobile concept.</figcaption>
+        </figure>
+        <h3 class="cs-subheading">Home screen (V2.1)</h3>
+        <figure class="cs-figure">
+          <div class="screen-image-scroll screen-image-scroll--series-home" tabindex="0" role="group" aria-label="Series V2.1 home-screen exploration; scroll horizontally to view all screens">
+            <img src="assets/series/home-v2-1.jpg" alt="Series V2.1 home-screen exploration" loading="lazy" decoding="async" />
+          </div>
+          <figcaption>Home-screen exploration from version 2.1.</figcaption>
+        </figure>
+        <h3 class="cs-subheading">Original visual direction</h3>
+        <div class="cs-gallery style-guide-gallery">
+          <figure class="cs-figure">
+            <img src="assets/series/style-guide-typography.jpg" alt="Series typography system using Noto Sans" loading="lazy" decoding="async" />
+            <figcaption>Typography</figcaption>
+          </figure>
+          <figure class="cs-figure">
+            <img src="assets/series/style-guide-color.jpg" alt="Series color palette with Estate Blue as the primary color" loading="lazy" decoding="async" />
+            <figcaption>Color palette</figcaption>
+          </figure>
+          <figure class="cs-figure">
+            <img src="assets/series/style-guide-buttons.jpg" alt="Series button states and primary, secondary, and tertiary button types" loading="lazy" decoding="async" />
+            <figcaption>Button states</figcaption>
+          </figure>
+        </div>
+        <h3 class="cs-subheading">High-fidelity screens (V3)</h3>
+        <p class="screen-scroll-hint">Scroll each screen strip horizontally; its caption stays below.</p>
+        <div class="screens">
+          <div class="screen-group">
+            <h4>Create account</h4>
+            <figure class="cs-figure">
+              <div class="screen-image-scroll screen-image-scroll--series-create" tabindex="0" role="group" aria-label="Series account-creation flow; scroll horizontally to view all screens">
+                <img src="assets/series/v3-create-account.jpg" alt="Series account creation, email verification, and profile setup screens" loading="lazy" decoding="async" />
+              </div>
+              <figcaption>Account creation and onboarding.</figcaption>
+            </figure>
+          </div>
+          <div class="screen-group">
+            <h4>Login</h4>
+            <figure class="cs-figure">
+              <div class="screen-image-scroll screen-image-scroll--series-login" tabindex="0" role="group" aria-label="Series login flow; scroll horizontally to view all screens">
+                <img src="assets/series/v3-login.png" alt="Series login screens showing empty and completed form states" loading="lazy" decoding="async" />
+              </div>
+              <figcaption>Returning-user login.</figcaption>
+            </figure>
+          </div>
+          <div class="screen-group">
+            <h4>Reach out through a news feed post</h4>
+            <figure class="cs-figure">
+              <div class="screen-image-scroll screen-image-scroll--series-feed" tabindex="0" role="group" aria-label="Series application-from-feed flow; scroll horizontally to view all screens">
+                <img src="assets/series/v3-news-feed.png" alt="Series feed and application-submission screens" loading="lazy" decoding="async" />
+              </div>
+              <figcaption>Discover a collaborator and send an application.</figcaption>
+            </figure>
+          </div>
+          <div class="screen-group">
+            <h4>Bottom navigation</h4>
+            <figure class="cs-figure">
+              <div class="screen-image-scroll screen-image-scroll--series-navigation" tabindex="0" role="group" aria-label="Series primary navigation screens; scroll horizontally to view all screens">
+                <img src="assets/series/v3-bottom-navigation.png" alt="Series calendar, messages, notifications, and profile screens" loading="lazy" decoding="async" />
+              </div>
+              <figcaption>Core sections available through the bottom navigation.</figcaption>
+            </figure>
+          </div>
+          <div class="screen-group">
+            <h4>Messages and trial status</h4>
+            <div class="screen-gallery">
+              <figure class="cs-figure">
+                <div class="screen-image-scroll screen-image-scroll--series-message-access" tabindex="0" role="group" aria-label="Series message and trial-status screens; scroll horizontally to view all screens">
+                  <img src="assets/series/v3-message-access.png" alt="Series direct-message and trial-status screens" loading="lazy" decoding="async" />
+                </div>
+                <figcaption>Message and trial-status access.</figcaption>
+              </figure>
+              <figure class="cs-figure">
+                <div class="screen-image-scroll screen-image-scroll--series-messaging" tabindex="0" role="group" aria-label="Series messaging screens; scroll horizontally to view all screens">
+                  <img src="assets/series/v3-messaging.png" alt="Series conversation and message composition screens" loading="lazy" decoding="async" />
+                </div>
+                <figcaption>Conversation and message composition.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="screen-group">
+            <h4>NDA access and signing</h4>
+            <div class="screen-gallery">
+              <figure class="cs-figure">
+                <div class="screen-image-scroll screen-image-scroll--series-nda-notification" tabindex="0" role="group" aria-label="Series NDA notification flow; scroll horizontally to view all screens">
+                  <img src="assets/series/v3-nda-notification.png" alt="Series NDA access through notifications and trial status" loading="lazy" decoding="async" />
+                </div>
+                <figcaption>Access the NDA through a notification.</figcaption>
+              </figure>
+              <figure class="cs-figure">
+                <div class="screen-image-scroll screen-image-scroll--series-nda-signing" tabindex="0" role="group" aria-label="Series NDA signing flow; scroll horizontally to view all screens">
+                  <img src="assets/series/v3-nda-signing.jpg" alt="Series NDA review, signature, and confirmation screens" loading="lazy" decoding="async" />
+                </div>
+                <figcaption>Review and sign the NDA.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </details>
     </div>
 
     <div class="cs-section fade-up" id="testing">
@@ -215,7 +316,7 @@
       <h2>Validating the collaboration journey — including the hard parts</h2>
       <p>I ran unmoderated usability testing through Maze with participants spanning all three persona archetypes. The test scenario was designed to simulate the full journey from first-time signup to NDA signing.</p>
       <p><strong>Scenario:</strong> You have an idea that could solve other people's problems. As a first-time Series user, show how you would build your team to kick off your project.</p>
-      <div class="stats">
+      <div class="stats stats--five">
         <div class="stat"><p class="stat-num">100%</p><p class="stat-label">successfully created an account</p></div>
         <div class="stat"><p class="stat-num">82%</p><p class="stat-label">successfully sent a message</p></div>
         <div class="stat"><p class="stat-num">70%</p><p class="stat-label">accessed the NDA section</p></div>
@@ -226,10 +327,27 @@
         <p>The 70% NDA completion rate was the most instructive result — some participants didn't realise the NDA step was optional at the early stage. This informed a post-testing fix: adding a clearer contextual prompt explaining when and why the NDA gets triggered.</p>
       </div>
       <p style="font-size:0.875rem;font-weight:600;color:var(--text);margin-top:2rem;margin-bottom:0.75rem;">Testing documentation</p>
-      <div class="img-upload-grid">
-        <div class="img-upload-box"><input type="file" accept="image/*" onchange="previewImage(this)" /><span class="upload-icon">＋</span><span class="upload-label">Add testing photo</span><img alt="Testing photo 1" /></div>
-        <div class="img-upload-box"><input type="file" accept="image/*" onchange="previewImage(this)" /><span class="upload-icon">＋</span><span class="upload-label">Add testing photo</span><img alt="Testing photo 2" /></div>
-        <div class="img-upload-box"><input type="file" accept="image/*" onchange="previewImage(this)" /><span class="upload-icon">＋</span><span class="upload-label">Add testing photo</span><img alt="Testing photo 3" /></div>
+      <div class="cs-gallery testing-gallery testing-gallery--featured-first">
+        <figure class="cs-figure">
+          <img src="assets/series/testing-account.png" alt="Maze task outcomes and prototype accessibility and copy improvements" loading="lazy" decoding="async" />
+          <figcaption>Task outcomes and copy improvements.</figcaption>
+        </figure>
+        <figure class="cs-figure">
+          <img src="assets/series/testing-messaging.png" alt="Maze mission-path results from Series usability testing" loading="lazy" decoding="async" />
+          <figcaption>Mission paths from usability testing.</figcaption>
+        </figure>
+        <figure class="cs-figure">
+          <img src="assets/series/testing-nda-access.png" alt="Maze participant paths and results for a Series prototype task" loading="lazy" decoding="async" />
+          <figcaption>Participant paths and task results.</figcaption>
+        </figure>
+        <figure class="cs-figure testing-figure--raised">
+          <img src="assets/series/testing-nda-signing.png" alt="Maze results for the Series NDA signing task" loading="lazy" decoding="async" />
+          <figcaption>NDA signing task results.</figcaption>
+        </figure>
+        <figure class="cs-figure">
+          <img src="assets/series/testing-product-understanding.png" alt="Series usability-testing success metric and task-completion summary" loading="lazy" decoding="async" />
+          <figcaption>Overall task-completion summary.</figcaption>
+        </figure>
       </div>
     </div>
 
@@ -285,23 +403,6 @@
       if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
-
-  function previewImage(input) {
-    const box = input.parentElement;
-    const img = box.querySelector('img');
-    const icon = box.querySelector('.upload-icon');
-    const label = box.querySelector('.upload-label');
-    if (input.files && input.files[0]) {
-      const reader = new FileReader();
-      reader.onload = e => {
-        img.src = e.target.result;
-        img.style.display = 'block';
-        icon.style.display = 'none';
-        label.style.display = 'none';
-      };
-      reader.readAsDataURL(input.files[0]);
-    }
-  }
 
   // DARK MODE
   const _toggle = document.getElementById("theme-toggle");
