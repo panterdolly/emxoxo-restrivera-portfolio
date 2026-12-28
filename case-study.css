@@ -440,7 +440,6 @@ html.dark .stats { --stats-accent: #a6c982; }
   gap: 1rem; margin: 2rem 0;
 }
 .cs-gallery .cs-figure { min-width: 0; margin: 0; }
-.style-guide-gallery { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
 .screen-gallery { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 .screen-gallery .cs-figure { min-width: 0; margin: 0; }
 .screen-group .screen-image-scroll {
@@ -464,11 +463,8 @@ html.dark .stats { --stats-accent: #a6c982; }
 .screen-group .screen-image-scroll--series-login { --screen-image-width: 900px; }
 .screen-group .screen-image-scroll--series-feed { --screen-image-width: 1200px; }
 .screen-group .screen-image-scroll--series-navigation { --screen-image-width: 1100px; }
-.screen-group .screen-image-scroll--series-message-access { --screen-image-width: 793px; }
-.screen-group .screen-image-scroll--series-messaging { --screen-image-width: 765px; }
 .screen-group .screen-image-scroll--series-nda-notification { --screen-image-width: 1150px; }
 .screen-group .screen-image-scroll--series-nda-signing { --screen-image-width: 1200px; }
-.original-ui-details .screen-image-scroll--series-home img { width: 1296px; max-width: none; }
 .screen-group .screen-image-scroll:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .original-ui-details {
   border: 1px solid var(--border); border-radius: var(--radius);
@@ -547,6 +543,8 @@ html.dark .stats { --stats-accent: #a6c982; }
 }
 .cs-next > div:last-child { margin-left: auto; text-align: right; }
 .cs-next > div:last-child a { justify-content: flex-end; }
+.cs-next--previous-only > div:last-child { margin-left: 0; text-align: left; }
+.cs-next--previous-only > div:last-child a { justify-content: flex-start; }
 .cs-next-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--subtle); margin-bottom: 0.5rem; }
 .cs-next a {
   font-family: var(--serif); font-size: 1.5rem; color: var(--text);
