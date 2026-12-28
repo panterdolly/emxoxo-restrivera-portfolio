@@ -187,14 +187,18 @@
 
   /* HERO */
   .hero {
-    min-height: 100vh;
+    min-height: 75vh;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 8rem 3rem 5rem;
+    padding: 6rem 3rem 3.5rem;
     max-width: 1100px;
     margin: 0 auto;
+  }
+
+  .hero + #works {
+    padding-top: 5rem;
   }
 
   .hero-inner {
@@ -365,30 +369,34 @@
   /* SKILLS */
   .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1px;
-    background: var(--border);
-    border: 1px solid var(--border);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
   }
 
   .skill-item {
     background: var(--bg);
-    padding: 1.75rem 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.5rem;
   }
 
   .skill-item h4 {
-    font-size: 0.8125rem;
-    font-weight: 500;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 0.75rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--text);
+    margin-bottom: 1rem;
   }
 
   .skill-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+    list-style: none;
+  }
+
+  .skill-tags--tools {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .tag {
@@ -405,6 +413,153 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1.5rem;
+  }
+
+  .cambridge-highlights {
+    margin-top: 4.5rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .cambridge-heading {
+    margin-bottom: 2rem;
+  }
+
+  .cambridge-eyebrow {
+    color: var(--subtle);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+  }
+
+  .cambridge-heading h2 {
+    font-family: var(--serif);
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+  }
+
+  .highlight-list {
+    border-top: 1px solid var(--border);
+  }
+
+  .highlight-item {
+    display: grid;
+    grid-template-columns: minmax(180px, 0.8fr) minmax(280px, 1.35fr) minmax(190px, 0.85fr);
+    align-items: start;
+    gap: 2rem;
+    padding: 1.75rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .highlight-title {
+    display: grid;
+    grid-template-columns: 2rem 1fr;
+    align-items: start;
+    column-gap: 0.75rem;
+  }
+
+  .highlight-index {
+    color: var(--subtle);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding-top: 0.2rem;
+  }
+
+  .highlight-title h3 {
+    font-size: 1.125rem;
+    line-height: 1.3;
+    letter-spacing: -0.025em;
+  }
+
+  .highlight-role {
+    grid-column: 2;
+    color: var(--subtle);
+    font-size: 0.75rem;
+    font-weight: 500;
+    margin-top: 0.5rem;
+  }
+
+  .highlight-copy p {
+    color: var(--muted);
+    font-size: 0.875rem;
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+  }
+
+  .highlight-copy p strong {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .highlight-copy p:last-child {
+    margin-bottom: 0;
+  }
+
+  .highlight-metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .highlight-metric {
+    padding-left: 0.75rem;
+    border-left: 1px solid var(--border);
+  }
+
+  .highlight-metric strong {
+    display: block;
+    color: var(--text);
+    font-size: 1.5rem;
+    line-height: 1;
+    letter-spacing: -0.04em;
+  }
+
+  .highlight-metric span {
+    display: block;
+    color: var(--subtle);
+    font-size: 0.6875rem;
+    line-height: 1.45;
+    margin-top: 0.5rem;
+  }
+
+  .highlight-outcome {
+    color: var(--muted);
+    font-size: 0.8125rem;
+    line-height: 1.55;
+    padding-left: 0.75rem;
+    border-left: 1px solid var(--border);
+  }
+
+  .highlight-outcome strong {
+    display: block;
+    color: var(--text);
+    font-size: 1.5rem;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    margin-bottom: 0.5rem;
+  }
+
+  .cambridge-disclosure {
+    color: var(--subtle);
+    font-size: 0.8125rem;
+    line-height: 1.55;
+    margin-top: 1.25rem;
+  }
+
+  @media (max-width: 900px) and (min-width: 769px) {
+    .highlight-item {
+      grid-template-columns: minmax(160px, 0.8fr) minmax(230px, 1.2fr);
+      gap: 1.5rem;
+    }
+
+    .highlight-metrics,
+    .highlight-outcome {
+      grid-column: 2;
+    }
   }
 
   .work-card {
@@ -556,16 +711,51 @@
     flex-direction: column;
     justify-content: space-between;
     gap: 1.5rem;
-    transition: background var(--transition), transform 0.25s ease, box-shadow 0.25s ease;
+    transition: background var(--transition), border-color var(--transition), transform 0.25s ease, box-shadow 0.25s ease;
     min-height: 130px;
     border-radius: 16px;
     border: 1px solid var(--border);
   }
 
-  .ext-link:hover {
-    background: var(--surface);
+  .ext-link--dribbble {
+    --platform-color: #c72e67;
+    --platform-foreground: #ffffff;
+  }
+
+  .ext-link--behance {
+    --platform-color: #1769ff;
+    --platform-foreground: #ffffff;
+  }
+
+  .ext-link--medium {
+    --platform-color: #000000;
+    --platform-foreground: #ffffff;
+  }
+
+  .ext-link--figma {
+    --platform-color: #7b2fea;
+    --platform-foreground: #ffffff;
+  }
+
+  .ext-link:hover,
+  .ext-link:focus-visible {
+    background: var(--platform-color);
+    border-color: var(--platform-color);
+    color: var(--platform-foreground);
     transform: translateY(-4px);
     box-shadow: 0 8px 32px rgba(0,0,0,0.06);
+  }
+
+  .ext-link:focus-visible {
+    outline: 2px solid var(--platform-color);
+    outline-offset: 3px;
+  }
+
+  .ext-link:hover .ext-link-label,
+  .ext-link:focus-visible .ext-link-label,
+  .ext-link:hover .ext-link-arrow,
+  .ext-link:focus-visible .ext-link-arrow {
+    color: var(--platform-foreground);
   }
 
   .ext-link-label {
@@ -586,6 +776,7 @@
     font-size: 0.875rem;
     color: var(--muted);
     align-self: flex-end;
+    transition: color var(--transition);
   }
 
   /* CONTACT */
@@ -625,13 +816,15 @@
     font-weight: 500;
   }
 
-  .skill-item h4 {
+  .skill-item .tag {
+    background: none;
+    color: var(--muted);
+    border-radius: 0;
+    padding: 0.2rem 0;
     font-size: 0.8125rem;
-    font-weight: 600;
-    letter-spacing: 0.07em;
-    text-transform: uppercase;
-    color: var(--subtle);
-    margin-bottom: 0.75rem;
+    font-weight: 400;
+    line-height: 1.5;
+    white-space: nowrap;
   }
 
   .contact-email {
@@ -680,15 +873,27 @@
   }
 
   /* RESPONSIVE */
+  @media (max-width: 1024px) and (min-width: 769px) {
+    .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
   @media (max-width: 768px) {
     nav { padding: 1rem 1.5rem; }
     .nav-links { display: none; }
     section { padding: 4rem 1.5rem; }
-    .hero { padding: 7rem 1.5rem 4rem; }
+    .hero { min-height: 75vh; padding: 6rem 1.5rem 3rem; }
+    .hero + #works { padding-top: 3rem; }
     .hero h1 { white-space: normal; font-size: clamp(1.5rem, 6vw, 2rem); }
     .hero-desc { white-space: normal; font-size: 0.875rem; }
     .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .skills-grid { grid-template-columns: 1fr; }
     .work-grid { grid-template-columns: 1fr; }
+    .cambridge-highlights { margin-top: 3rem; padding-top: 2rem; }
+    .highlight-item,
+    .highlight-item--no-metrics { grid-template-columns: 1fr; gap: 1rem; }
+    .highlight-role { grid-column: 2; }
+    .highlight-metrics,
+    .highlight-outcome { grid-column: 1; }
     .work-card.featured { grid-column: auto; }
     .contact-inner { flex-direction: column; align-items: flex-start; }
     footer { flex-direction: column; gap: 0.5rem; text-align: center; }
@@ -803,11 +1008,11 @@
 
 <!-- WORK -->
 <section id="works">
-  <p class="section-label">Selected works</p>
+  <p class="section-label">Selected case studies</p>
   <div class="work-grid">
 
     <!-- Featured -->
-    <a href="faveway.html" class="work-card featured fade-up">
+    <a href="faveway.html" class="work-card fade-up">
       <div class="work-img">
         <div class="work-img-inner">
           <div class="work-placeholder cover-faveway" style="font-size:1rem; font-family:var(--sans); letter-spacing:0.08em; text-transform:uppercase;">Faveway</div>
@@ -849,90 +1054,75 @@
       </div>
     </a>
 
-    <a href="bsa.html" class="work-card fade-up">
-      <div class="work-img">
-        <div class="work-img-inner">
-          <div class="work-placeholder cover-voila" style="font-size:0.875rem; font-family:var(--sans); letter-spacing:0.08em; text-transform:uppercase;">Voila</div>
-        </div>
-      </div>
-      <div class="work-info">
-        <div class="work-meta">
-          <div class="work-tags">
-            <span class="work-tag">UI Design</span>
-            <span class="work-tag">UX Design</span>
-            <span class="work-tag">Research</span>
-          </div>
-          <p class="work-title">Voila</p>
-          <p class="work-desc">Made personalised activity recommendations clear and trustworthy for B1–B2 learners.</p>
-          <p class="work-time">⏱ 4 min read</p>
-        </div>
-        <span class="work-arrow">↗</span>
-      </div>
-    </a>
+  </div>
 
-    <a href="weloveieltsmaterialcard.html" class="work-card fade-up">
-      <div class="work-img">
-        <div class="work-img-inner">
-          <div class="work-placeholder cover-ielts" style="font-size:0.875rem; font-family:var(--sans); letter-spacing:0.08em; text-transform:uppercase;">We Love IELTS</div>
-        </div>
+  <div class="cambridge-highlights fade-up">
+    <div class="cambridge-heading">
+      <div>
+        <p class="cambridge-eyebrow">Cambridge University Press &amp; Assessment</p>
+        <h2>Selected project highlights</h2>
+        <p class="cambridge-disclosure">Shared as high-level summaries to respect confidentiality. Detailed screens, internal research, and unpublished study data are not included.</p>
       </div>
-      <div class="work-info">
-        <div class="work-meta">
-          <div class="work-tags">
-            <span class="work-tag">UI Design</span>
-            <span class="work-tag">UX Design</span>
-            <span class="work-tag">Research</span>
-          </div>
-          <p class="work-title">We Love IELTS — Material Card</p>
-          <p class="work-desc">Improved readability and accessibility across IELTS study material cards.</p>
-          <p class="work-time">⏱ 3 min read</p>
-        </div>
-        <span class="work-arrow">↗</span>
-      </div>
-    </a>
+    </div>
 
-    <a href="activityhomepage.html" class="work-card fade-up">
-      <div class="work-img">
-        <div class="work-img-inner">
-          <div class="work-placeholder cover-bsa1" style="font-size:0.875rem; font-family:var(--sans); letter-spacing:0.08em; text-transform:uppercase;">Voila · BSA1</div>
+    <div class="highlight-list">
+      <article class="highlight-item">
+        <div class="highlight-title">
+          <span class="highlight-index">01</span>
+          <h3>Voila · Activity recommendations</h3>
+          <p class="highlight-role">Lead UI/UX Designer</p>
         </div>
-      </div>
-      <div class="work-info">
-        <div class="work-meta">
-          <div class="work-tags">
-            <span class="work-tag">UI Design</span>
-            <span class="work-tag">UX Design</span>
-            <span class="work-tag">Research</span>
-          </div>
-          <p class="work-title">Voila — BSA1 Reading Activity</p>
-          <p class="work-desc">Reduced pre-activity friction for a faster, more engaging English reading experience.</p>
-          <p class="work-time">⏱ 4 min read</p>
+        <div class="highlight-copy">
+          <p>Refined Voila’s activity recommendation page for B1–B2 English learners after their anchor test.</p>
+          <p>Applied labor perception bias by showing how anchor-test results shaped each recommendation, helping learners feel more confident in the activity list.</p>
         </div>
-        <span class="work-arrow">↗</span>
-      </div>
-    </a>
+        <div class="highlight-metrics" aria-label="Usability test results">
+          <div class="highlight-metric"><strong>100%</strong><span>of participants understood recommended activities</span></div>
+          <div class="highlight-metric"><strong>80%</strong><span>of participants understood each screen’s context and flow</span></div>
+        </div>
+      </article>
 
-    <a href="ecommerce.html" class="work-card fade-up">
-      <div class="work-img">
-        <div class="work-img-inner">
-          <div class="work-placeholder cover-ecommerce" style="font-size:0.875rem; font-family:var(--sans); letter-spacing:0.08em; text-transform:uppercase;">E-commerce</div>
+      <article class="highlight-item">
+        <div class="highlight-title">
+          <span class="highlight-index">02</span>
+          <h3>Voila · BSA1 reading activity</h3>
+          <p class="highlight-role">Lead UI/UX Designer</p>
         </div>
-      </div>
-      <div class="work-info">
-        <div class="work-meta">
-          <div class="work-tags">
-            <span class="work-tag">UI Design</span>
-            <span class="work-tag">UX Design</span>
-            <span class="work-tag">Research</span>
-          </div>
-          <p class="work-title">E-commerce Platform</p>
-          <p class="work-desc">A B2B e-commerce platform for Cambridge UP&A — streamlining procurement of educational materials for schools and institutions.</p>
-          <p class="work-time">⏱ 3 min read</p>
+        <div class="highlight-copy">
+          <p>Streamlined the B1–B2 reading journey, removing unnecessary steps between activity selection and BSA1.</p>
+          <p>To address drop-offs before the activity, the redesign created a more direct path to reading with the goal of improving activity completion.</p>
         </div>
-        <span class="work-arrow">↗</span>
-      </div>
-    </a>
+        <div class="highlight-metrics" aria-label="Usability test results">
+          <div class="highlight-metric"><strong>129.5s</strong><span>average time per activity task; faster than the previous version</span></div>
+          <div class="highlight-metric"><strong>More</strong><span>activities completed per learner after implementation</span></div>
+        </div>
+      </article>
 
+      <article class="highlight-item">
+        <div class="highlight-title">
+          <span class="highlight-index">03</span>
+          <h3>We Love IELTS · Material card</h3>
+          <p class="highlight-role">UI/UX Designer</p>
+        </div>
+        <div class="highlight-copy">
+          <p>Redesigned the We Love IELTS material card so IELTS candidates could scan and understand resources more easily.</p>
+          <p>Text overlap and inconsistent emphasis made key information harder to scan.</p>
+        </div>
+        <div class="highlight-outcome"><strong>Shipped</strong>Redesigned component received positive user and stakeholder feedback.</div>
+      </article>
+
+      <article class="highlight-item highlight-item--no-metrics">
+        <div class="highlight-title">
+          <span class="highlight-index">04</span>
+          <h3>Cambridge B2B Ecommerce</h3>
+          <p class="highlight-role">UI/UX Designer</p>
+        </div>
+        <div class="highlight-copy">
+          <p>Worked with the team to design a B2B platform that helps schools and other institutions source educational materials from Cambridge.</p>
+          <p>Refined the previous designer’s screens and created a journey map to present to stakeholders during product development.</p>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -974,48 +1164,49 @@
     <div class="skills-grid fade-up">
       <div class="skill-item">
         <h4>Design</h4>
-        <div class="skill-tags">
-          <span class="tag">UI Design</span>
-          <span class="tag">UX Design</span>
-          <span class="tag">Interaction Design</span>
-          <span class="tag">Prototyping</span>
-          <span class="tag">Information Architecture</span>
-          <span class="tag">UX Audit</span>
-        </div>
+        <ul class="skill-tags">
+          <li class="tag">UI Design</li>
+          <li class="tag">UX Design</li>
+          <li class="tag">Interaction Design</li>
+          <li class="tag">Prototyping</li>
+          <li class="tag">Information Architecture</li>
+          <li class="tag">UX Audit</li>
+        </ul>
       </div>
       <div class="skill-item">
         <h4>Systems</h4>
-        <div class="skill-tags">
-          <span class="tag">Mobile Apps</span>
-          <span class="tag">Web</span>
-          <span class="tag">CMS</span>
-          <span class="tag">Website</span>
-          <span class="tag">Design System</span>
-        </div>
+        <ul class="skill-tags">
+          <li class="tag">Mobile Apps</li>
+          <li class="tag">Web</li>
+          <li class="tag">Marketing Websites</li>
+          <li class="tag">CMS</li>
+          <li class="tag">Design System</li>
+        </ul>
       </div>
       <div class="skill-item">
         <h4>Tools</h4>
-        <div class="skill-tags">
-          <span class="tag">Figma</span>
-          <span class="tag">Figma Make</span>
-          <span class="tag">FigJam</span>
-          <span class="tag">Maze</span>
-          <span class="tag">Notion</span>
-          <span class="tag">Jira</span>
-          <span class="tag">Claude</span>
-          <span class="tag">ChatGPT</span>
-          <span class="tag">Dovetail</span>
-        </div>
+        <ul class="skill-tags skill-tags--tools">
+          <li class="tag">Figma</li>
+          <li class="tag">Figma Make</li>
+          <li class="tag">FigJam</li>
+          <li class="tag">Maze</li>
+          <li class="tag">Notion</li>
+          <li class="tag">Jira</li>
+          <li class="tag">Claude</li>
+          <li class="tag">ChatGPT</li>
+          <li class="tag">Dovetail</li>
+          <li class="tag">GitHub</li>
+        </ul>
       </div>
       <div class="skill-item">
         <h4>Methods</h4>
-        <div class="skill-tags">
-          <span class="tag">User Interviews</span>
-          <span class="tag">Unmoderated Usability Testing</span>
-          <span class="tag">Moderated Usability Testing</span>
-          <span class="tag">Service Safari</span>
-          <span class="tag">Heuristic Analysis</span>
-        </div>
+        <ul class="skill-tags">
+          <li class="tag">User Interviews</li>
+          <li class="tag">Unmoderated Usability Testing</li>
+          <li class="tag">Moderated Usability Testing</li>
+          <li class="tag">Service Safari</li>
+          <li class="tag">Heuristic Analysis</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -1027,22 +1218,22 @@
 <section id="elsewhere">
   <p class="section-label">Elsewhere</p>
   <div class="links-grid fade-up">
-    <a href="https://dribbble.com/Em25" target="_blank" class="ext-link">
+    <a href="https://dribbble.com/Em25" target="_blank" class="ext-link ext-link--dribbble">
       <span class="ext-link-label">Visual work</span>
       <span class="ext-link-title">Dribbble</span>
       <span class="ext-link-arrow">↗</span>
     </a>
-    <a href="https://www.behance.net/emrestrivera" target="_blank" class="ext-link">
+    <a href="https://www.behance.net/emrestrivera" target="_blank" class="ext-link ext-link--behance">
       <span class="ext-link-label">UX case studies</span>
       <span class="ext-link-title">Behance</span>
       <span class="ext-link-arrow">↗</span>
     </a>
-    <a href="https://medium.com/@emrestrivera" target="_blank" class="ext-link">
+    <a href="https://medium.com/@emrestrivera" target="_blank" class="ext-link ext-link--medium">
       <span class="ext-link-label">Writing</span>
       <span class="ext-link-title">Medium</span>
       <span class="ext-link-arrow">↗</span>
     </a>
-    <a href="https://www.figma.com/design/XnJ1GTRTsof696LJYrTegV/Design-System-V2.0?node-id=0-1" target="_blank" class="ext-link">
+    <a href="https://www.figma.com/design/XnJ1GTRTsof696LJYrTegV/Design-System-V2.0?node-id=0-1" target="_blank" class="ext-link ext-link--figma">
       <span class="ext-link-label">WIP project</span>
       <span class="ext-link-title">Design System V2.0</span>
       <span class="ext-link-arrow">↗</span>
