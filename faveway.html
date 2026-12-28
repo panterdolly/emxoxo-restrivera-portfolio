@@ -458,18 +458,6 @@
     });
   });
 
-  const _t = document.getElementById("theme-toggle");
-  const _th = document.getElementById("toggle-thumb");
-  const _tr = document.getElementById("toggle-track");
-  const _h = document.documentElement;
-  const applyDark = (dark) => {
-    if (dark) { _h.classList.add("dark"); if(_th){_th.style.transform="translateX(14px)";_th.style.background="#f0efeb";} if(_tr){_tr.style.background="#4a4a45";} }
-    else { _h.classList.remove("dark"); if(_th){_th.style.transform="translateX(0)";_th.style.background="";} if(_tr){_tr.style.background="";} }
-  };
-  const sv = localStorage.getItem("theme");
-  applyDark(sv === "dark" || (!sv && window.matchMedia("(prefers-color-scheme: dark)").matches));
-  if(_t){ _t.addEventListener("click", () => { const d = !_h.classList.contains("dark"); localStorage.setItem("theme", d ? "dark" : "light"); applyDark(d); }); }
-
   // DARK MODE
   const _toggle = document.getElementById("theme-toggle");
   const _iconSun = document.getElementById("icon-sun");
