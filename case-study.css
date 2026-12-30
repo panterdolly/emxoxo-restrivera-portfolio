@@ -215,6 +215,54 @@ nav {
 .opportunity h4 { font-size: 0.9375rem; font-weight: 600; margin-bottom: 0.75rem; color: var(--text); }
 .opportunity p { font-size: 0.9375rem; color: var(--muted); margin: 0; max-width: 100%; line-height: 1.65; }
 
+.opportunities--faveway {
+  counter-reset: faveway-opportunity;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+.opportunities--faveway .opportunity {
+  counter-increment: faveway-opportunity;
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  align-content: start;
+  gap: 1rem 0.75rem;
+  padding: 1.35rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 14%, var(--border));
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: 0 6px 24px color-mix(in srgb, var(--text) 5%, transparent);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+.opportunities--faveway .opportunity::before {
+  content: "0" counter(faveway-opportunity);
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.opportunities--faveway .opportunity:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  box-shadow: 0 16px 36px color-mix(in srgb, var(--text) 10%, transparent);
+}
+.opportunities--faveway .opportunity h4 {
+  align-self: center;
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+}
+.opportunities--faveway .opportunity p {
+  grid-column: 1 / -1;
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
 /* PERSONAS */
 .personas {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -558,6 +606,7 @@ html.dark .stats { --stats-accent: #a6c982; }
 }
 
 .cs-figure { margin: 2rem 0; }
+.cs-section .series-low-fidelity-figure { width: 80%; margin: 2rem auto; }
 .cs-figure img {
   display: block; width: 100%; height: auto;
   border: 1px solid var(--border); border-radius: var(--radius);
