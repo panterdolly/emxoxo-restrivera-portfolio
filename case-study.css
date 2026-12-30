@@ -215,13 +215,13 @@ nav {
 .opportunity h4 { font-size: 0.9375rem; font-weight: 600; margin-bottom: 0.75rem; color: var(--text); }
 .opportunity p { font-size: 0.9375rem; color: var(--muted); margin: 0; max-width: 100%; line-height: 1.65; }
 
-.opportunities--faveway {
-  counter-reset: faveway-opportunity;
+.opportunities--numbered {
+  counter-reset: opportunity;
   grid-template-columns: 1fr;
   gap: 1rem;
 }
-.opportunities--faveway .opportunity {
-  counter-increment: faveway-opportunity;
+.opportunities--numbered .opportunity {
+  counter-increment: opportunity;
   display: grid;
   grid-template-columns: 2rem minmax(0, 1fr);
   align-content: start;
@@ -233,8 +233,8 @@ nav {
   box-shadow: 0 6px 24px color-mix(in srgb, var(--text) 5%, transparent);
   transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
 }
-.opportunities--faveway .opportunity::before {
-  content: "0" counter(faveway-opportunity);
+.opportunities--numbered .opportunity::before {
+  content: "0" counter(opportunity);
   display: grid;
   width: 2rem;
   height: 2rem;
@@ -246,19 +246,19 @@ nav {
   font-weight: 700;
   letter-spacing: 0.02em;
 }
-.opportunities--faveway .opportunity:hover {
+.opportunities--numbered .opportunity:hover {
   transform: translateY(-3px);
   border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
   box-shadow: 0 16px 36px color-mix(in srgb, var(--text) 10%, transparent);
 }
-.opportunities--faveway .opportunity h4 {
+.opportunities--numbered .opportunity h4 {
   align-self: center;
   margin: 0;
   font-size: 0.9375rem;
   line-height: 1.4;
   letter-spacing: -0.015em;
 }
-.opportunities--faveway .opportunity p {
+.opportunities--numbered .opportunity p {
   grid-column: 1 / -1;
   font-size: 0.875rem;
   line-height: 1.7;
